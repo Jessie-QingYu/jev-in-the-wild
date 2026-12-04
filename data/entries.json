@@ -15610,6 +15610,36 @@
         "pushedAt": "2026-09-21T21:51:03Z"
       },
       "tier": "listed"
+    },
+    {
+      "id": "e_tancyjevwiki",
+      "title": "Selects answer depth for a Transformer wiki",
+      "summary": "A Transformer wiki uses an optional TypeSafe Jev Choice call to select answer depth for eligible fact lookups. Its public demo lets readers browse linked articles and replay recorded answers without an API key.",
+      "url": "https://github.com/tancy-920/jev-agentic-wiki",
+      "kind": "code",
+      "category": "routing",
+      "categoryName": "Classification and routing",
+      "source": "github",
+      "sourceLabel": "tancy-920",
+      "author": "tancy-920",
+      "addedAt": "2026-12-04",
+      "metric": {
+        "type": "stars",
+        "value": 0
+      },
+      "sentiment": null,
+      "tags": [
+        "wiki",
+        "answer-depth",
+        "classification"
+      ],
+      "repo": {
+        "slug": "tancy-920/jev-agentic-wiki",
+        "archived": false,
+        "license": "MIT",
+        "language": "Python"
+      },
+      "tier": "unproven"
     }
   ]
 }
