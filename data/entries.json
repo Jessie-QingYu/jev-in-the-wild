@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05",
+  "generatedAt": "2026-12-06",
   "categories": [
     {
       "id": "routing",
@@ -720,7 +720,7 @@
       "addedAt": "2026-09-22",
       "metric": {
         "type": "stars",
-        "value": 33
+        "value": 34
       },
       "sentiment": null,
       "tags": [
@@ -1354,7 +1354,7 @@
       "addedAt": "2026-09-22",
       "metric": {
         "type": "stars",
-        "value": 14216
+        "value": 14242
       },
       "sentiment": null,
       "tags": [
@@ -1418,7 +1418,7 @@
       "addedAt": "2026-09-22",
       "metric": {
         "type": "stars",
-        "value": 6
+        "value": 7
       },
       "sentiment": null,
       "tags": [
@@ -2605,7 +2605,7 @@
         "archived": false,
         "license": "MIT",
         "language": "TypeScript",
-        "pushedAt": "2026-12-03T20:22:46Z"
+        "pushedAt": "2026-12-05T19:29:43Z"
       },
       "tier": "listed"
     },
@@ -4078,7 +4078,7 @@
       "addedAt": "2026-09-20",
       "metric": {
         "type": "stars",
-        "value": 1317
+        "value": 1322
       },
       "sentiment": null,
       "tags": [
@@ -4355,7 +4355,7 @@
       "addedAt": "2026-09-20",
       "metric": {
         "type": "stars",
-        "value": 622
+        "value": 621
       },
       "sentiment": null,
       "tags": [
@@ -4446,7 +4446,7 @@
         "archived": false,
         "license": "Apache-2.0",
         "language": "JavaScript",
-        "pushedAt": "2026-12-01T07:56:20Z"
+        "pushedAt": "2026-12-06T07:37:04Z"
       },
       "tier": "listed"
     },
@@ -5110,7 +5110,7 @@
         "archived": false,
         "license": "MIT",
         "language": "Rust",
-        "pushedAt": "2026-12-05T10:22:48Z"
+        "pushedAt": "2026-12-06T09:28:49Z"
       },
       "tier": "listed"
     },
@@ -5917,7 +5917,7 @@
         "archived": false,
         "license": "Apache-2.0",
         "language": "Python",
-        "pushedAt": "2026-11-29T03:43:22Z"
+        "pushedAt": "2026-12-05T11:08:17Z"
       },
       "tier": "listed"
     },
@@ -7055,7 +7055,7 @@
         "archived": false,
         "license": "CC0-1.0",
         "language": "Python",
-        "pushedAt": "2026-12-04T04:44:26Z"
+        "pushedAt": "2026-12-06T00:47:54Z"
       },
       "tier": "listed"
     },
@@ -7411,7 +7411,7 @@
         "archived": false,
         "license": "NOASSERTION",
         "language": "Python",
-        "pushedAt": "2026-12-05T06:51:19Z"
+        "pushedAt": "2026-12-06T06:53:40Z"
       },
       "tier": "listed"
     },
@@ -7592,7 +7592,7 @@
       "addedAt": "2026-09-20",
       "metric": {
         "type": "stars",
-        "value": 320
+        "value": 321
       },
       "sentiment": null,
       "tags": [
@@ -7886,7 +7886,7 @@
         "archived": false,
         "license": "MIT",
         "language": "Rust",
-        "pushedAt": "2026-12-05T10:26:27Z"
+        "pushedAt": "2026-12-06T05:44:55Z"
       },
       "tier": "listed"
     },
@@ -8549,7 +8549,7 @@
         "archived": false,
         "license": "NOASSERTION",
         "language": "Python",
-        "pushedAt": "2026-12-04T04:23:53Z"
+        "pushedAt": "2026-12-05T12:03:43Z"
       },
       "tier": "listed"
     },
@@ -8600,7 +8600,7 @@
       "addedAt": "2026-09-23",
       "metric": {
         "type": "stars",
-        "value": 622
+        "value": 621
       },
       "sentiment": null,
       "tags": [
@@ -8728,7 +8728,7 @@
       "addedAt": "2026-09-22",
       "metric": {
         "type": "stars",
-        "value": 802
+        "value": 803
       },
       "sentiment": null,
       "tags": [
@@ -8741,7 +8741,7 @@
         "archived": false,
         "license": "MIT",
         "language": "TypeScript",
-        "pushedAt": "2026-12-05T09:57:36Z"
+        "pushedAt": "2026-12-06T10:02:36Z"
       },
       "tier": "listed"
     },
@@ -9118,7 +9118,7 @@
         "archived": false,
         "license": "NOASSERTION",
         "language": "Python",
-        "pushedAt": "2026-12-05T09:48:54Z"
+        "pushedAt": "2026-12-06T09:32:10Z"
       },
       "tier": "listed"
     },
@@ -9303,7 +9303,7 @@
         "archived": false,
         "license": "",
         "language": "TypeScript",
-        "pushedAt": "2026-12-05T09:05:57Z"
+        "pushedAt": "2026-12-06T08:58:22Z"
       },
       "tier": "listed"
     },
@@ -9392,7 +9392,7 @@
         "archived": false,
         "license": "MIT",
         "language": "Ruby",
-        "pushedAt": "2026-11-28T21:02:55Z"
+        "pushedAt": "2026-12-05T21:02:05Z"
       },
       "tier": "listed"
     },
@@ -9791,7 +9791,7 @@
         "archived": false,
         "license": "NOASSERTION",
         "language": "",
-        "pushedAt": "2026-12-03T11:10:25Z"
+        "pushedAt": "2026-12-06T04:43:49Z"
       },
       "tier": "listed"
     },
@@ -10779,7 +10779,7 @@
       "addedAt": "2026-09-29",
       "metric": {
         "type": "stars",
-        "value": 188
+        "value": 189
       },
       "sentiment": null,
       "tags": [
@@ -10792,7 +10792,7 @@
         "archived": false,
         "license": "CC0-1.0",
         "language": "JavaScript",
-        "pushedAt": "2026-12-04T14:14:48Z"
+        "pushedAt": "2026-12-05T15:06:30Z"
       },
       "tier": "listed"
     },
@@ -10824,7 +10824,7 @@
         "archived": false,
         "license": "NOASSERTION",
         "language": "Python",
-        "pushedAt": "2026-12-05T10:40:14Z"
+        "pushedAt": "2026-12-06T09:49:45Z"
       },
       "tier": "listed"
     },
@@ -10856,7 +10856,7 @@
         "archived": false,
         "license": "CC0-1.0",
         "language": "HTML",
-        "pushedAt": "2026-12-05T01:02:33Z"
+        "pushedAt": "2026-12-06T01:02:30Z"
       },
       "tier": "listed"
     },
@@ -11003,7 +11003,7 @@
       "addedAt": "2026-09-26",
       "metric": {
         "type": "stars",
-        "value": 4
+        "value": 5
       },
       "sentiment": null,
       "tags": [
@@ -11144,7 +11144,7 @@
         "archived": false,
         "license": "",
         "language": "TypeScript",
-        "pushedAt": "2026-12-05T05:10:54Z"
+        "pushedAt": "2026-12-06T04:50:10Z"
       },
       "tier": "unproven"
     },
@@ -11163,7 +11163,7 @@
       "addedAt": "2026-10-01",
       "metric": {
         "type": "stars",
-        "value": 8045
+        "value": 8047
       },
       "sentiment": null,
       "tags": [
@@ -11320,7 +11320,7 @@
         "archived": false,
         "license": "NOASSERTION",
         "language": "Python",
-        "pushedAt": "2026-12-04T04:47:42Z"
+        "pushedAt": "2026-12-05T12:35:27Z"
       },
       "tier": "listed"
     },
@@ -11500,7 +11500,7 @@
         "archived": false,
         "license": "AGPL-3.0",
         "language": "TypeScript",
-        "pushedAt": "2026-12-03T18:24:36Z"
+        "pushedAt": "2026-12-05T22:09:39Z"
       },
       "tier": "listed"
     },
@@ -11590,7 +11590,7 @@
         "archived": false,
         "license": "MIT",
         "language": "JavaScript",
-        "pushedAt": "2026-12-04T03:17:28Z"
+        "pushedAt": "2026-12-05T10:51:13Z"
       },
       "tier": "listed"
     },
@@ -11648,7 +11648,7 @@
         "archived": false,
         "license": "MIT",
         "language": "TypeScript",
-        "pushedAt": "2026-11-28T21:43:06Z"
+        "pushedAt": "2026-12-05T21:42:54Z"
       },
       "tier": "listed"
     },
@@ -12518,7 +12518,7 @@
       "addedAt": "2026-09-28",
       "metric": {
         "type": "stars",
-        "value": 16
+        "value": 17
       },
       "sentiment": null,
       "tags": [
@@ -12531,7 +12531,7 @@
         "archived": false,
         "license": "NOASSERTION",
         "language": "Python",
-        "pushedAt": "2026-12-04T14:39:20Z"
+        "pushedAt": "2026-12-05T15:28:55Z"
       },
       "tier": "listed"
     },
@@ -13040,7 +13040,7 @@
         "archived": false,
         "license": "CC0-1.0",
         "language": "JavaScript",
-        "pushedAt": "2026-12-05T05:27:07Z"
+        "pushedAt": "2026-12-06T05:26:31Z"
       },
       "tier": "listed"
     },
@@ -13778,7 +13778,7 @@
       "addedAt": "2026-10-19",
       "metric": {
         "type": "stars",
-        "value": 3631
+        "value": 3641
       },
       "sentiment": null,
       "tags": [
@@ -14449,7 +14449,7 @@
       "addedAt": "2026-10-23",
       "metric": {
         "type": "stars",
-        "value": 1500
+        "value": 1502
       },
       "sentiment": null,
       "tags": [
@@ -14462,7 +14462,7 @@
         "archived": false,
         "license": "Apache-2.0",
         "language": "Rust",
-        "pushedAt": "2026-12-01T19:21:29Z"
+        "pushedAt": "2026-12-05T18:14:35Z"
       },
       "tier": "listed"
     },
