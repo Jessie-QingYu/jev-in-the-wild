@@ -2,7 +2,7 @@
 
 **Real-world use cases, open-source projects, benchmarks and criticism of [Jev](https://typesafe.ai), TypeSafe AI's System One model — what people actually build with it, and where it actually fails.**
 
-![entries](https://img.shields.io/badge/entries-505-2f81f7) ![open source](https://img.shields.io/badge/open%20source%20projects-281-2f81f7) ![updated](https://img.shields.io/badge/updated-2026--12--06-2f81f7) ![data license](https://img.shields.io/badge/data-CC0--1.0-2f81f7)
+![entries](https://img.shields.io/badge/entries-505-2f81f7) ![open source](https://img.shields.io/badge/open%20source%20projects-282-2f81f7) ![updated](https://img.shields.io/badge/updated-2026--12--06-2f81f7) ![data license](https://img.shields.io/badge/data-CC0--1.0-2f81f7)
 
 Three things make this different from the other Jev lists:
 
@@ -43,13 +43,13 @@ Three things make this different from the other Jev lists:
 
 | | |
 | --- | --- |
-| Entries | **505** listed, 36 unproven |
-| Open-source projects | 281 |
+| Entries | **505** listed, 37 unproven |
+| Open-source projects | 282 |
 | Reported use cases | 74 |
 | Analysis and criticism | 111 |
 | Official from TypeSafe AI | 50 |
-| Where the entries come from | GitHub 265, Reddit 143, YouTube 39, Hacker News 25, blogs and web 69 |
-| Languages of the code | Python 89, TypeScript 55, JavaScript 32, Rust 19, Go 12, HTML 12 |
+| Where the entries come from | GitHub 266, Reddit 143, YouTube 39, Hacker News 25, blogs and web 69 |
+| Languages of the code | Python 90, TypeScript 55, JavaScript 32, Rust 19, Go 12, HTML 12 |
 | Categories | 12 |
 | Last refreshed | 2026-12-06 |
 
@@ -760,13 +760,14 @@ Every other Jev list is a highlight reel. These are the entries that report a li
 
 ## New and unproven
 
-36 GitHub repositories that nobody has starred yet. They are kept apart from the list above and kept in the index anyway: unproven is not the same as bad, and a repository published yesterday has had no chance to be either. They graduate automatically on their first star.
+37 GitHub repositories that nobody has starred yet. They are kept apart from the list above and kept in the index anyway: unproven is not the same as bad, and a repository published yesterday has had no chance to be either. They graduate automatically on their first star.
 
 <details>
 <summary>Show the unproven list</summary>
 
 | What | What it does | Kind | Signal | Date |
 | --- | --- | --- | --- | --- |
+| [Selects answer depth for a Transformer wiki](https://github.com/tancy-920/jev-agentic-wiki) | A Transformer wiki uses an optional TypeSafe Jev Choice call to select answer depth for eligible fact lookups. Its public demo lets readers browse linked articles and replay recorded answers without an API key. | code | — | 2026-12-04 |
 | [Document measured Jev usage for Claude and Codex](https://github.com/ia-automation/How-to-use-JEV) | Portuguese-language guide collects Jev knowledge, skills, and measured examples for use with Claude and Codex. | official | — | 2026-10-01 |
 | [Website brand and AEO auditor using Jev](https://github.com/tjkimcloud/jev-site-auditor) | A site-auditing tool combines regex checks with Jev semantic judgments to score pages against custom brand and AEO rules. | code | — | 2026-09-22 |
 | [Function mock decorator delegating judgments to Jev](https://github.com/ma2saka/jevmock01) | A Japanese project that provides a function-mocking decorator for delegating decisions to Jev's typed judgment engine. | code | — | 2026-09-22 |
