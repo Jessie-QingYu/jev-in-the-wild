@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19",
+  "generatedAt": "2026-12-20",
   "categories": [
     {
       "id": "routing",
@@ -432,7 +432,7 @@
       "addedAt": "2026-09-22",
       "metric": {
         "type": "stars",
-        "value": 17
+        "value": 18
       },
       "sentiment": null,
       "tags": [
@@ -1354,7 +1354,7 @@
       "addedAt": "2026-09-22",
       "metric": {
         "type": "stars",
-        "value": 14513
+        "value": 14560
       },
       "sentiment": null,
       "tags": [
@@ -1367,7 +1367,7 @@
         "archived": false,
         "license": "Apache-2.0",
         "language": "Python",
-        "pushedAt": "2026-12-18T15:35:20Z"
+        "pushedAt": "2026-12-20T07:54:27Z"
       },
       "tier": "listed"
     },
@@ -4078,7 +4078,7 @@
       "addedAt": "2026-09-20",
       "metric": {
         "type": "stars",
-        "value": 1336
+        "value": 1335
       },
       "sentiment": null,
       "tags": [
@@ -4355,7 +4355,7 @@
       "addedAt": "2026-09-20",
       "metric": {
         "type": "stars",
-        "value": 624
+        "value": 625
       },
       "sentiment": null,
       "tags": [
@@ -4446,7 +4446,7 @@
         "archived": false,
         "license": "Apache-2.0",
         "language": "JavaScript",
-        "pushedAt": "2026-12-13T07:37:30Z"
+        "pushedAt": "2026-12-20T07:37:39Z"
       },
       "tier": "listed"
     },
@@ -5110,7 +5110,7 @@
         "archived": false,
         "license": "MIT",
         "language": "Rust",
-        "pushedAt": "2026-12-19T07:46:28Z"
+        "pushedAt": "2026-12-20T07:42:52Z"
       },
       "tier": "listed"
     },
@@ -5739,7 +5739,7 @@
       "addedAt": "2026-09-20",
       "metric": {
         "type": "stars",
-        "value": 183
+        "value": 184
       },
       "sentiment": null,
       "tags": [
@@ -5917,7 +5917,7 @@
         "archived": false,
         "license": "Apache-2.0",
         "language": "Python",
-        "pushedAt": "2026-12-18T07:09:38Z"
+        "pushedAt": "2026-12-20T02:14:28Z"
       },
       "tier": "listed"
     },
@@ -6680,7 +6680,7 @@
       "addedAt": "2026-09-20",
       "metric": {
         "type": "stars",
-        "value": 739
+        "value": 740
       },
       "sentiment": null,
       "tags": [
@@ -7055,7 +7055,7 @@
         "archived": false,
         "license": "CC0-1.0",
         "language": "Python",
-        "pushedAt": "2026-12-18T12:30:22Z"
+        "pushedAt": "2026-12-19T09:36:08Z"
       },
       "tier": "listed"
     },
@@ -7411,7 +7411,7 @@
         "archived": false,
         "license": "NOASSERTION",
         "language": "Python",
-        "pushedAt": "2026-12-19T06:59:18Z"
+        "pushedAt": "2026-12-20T07:10:21Z"
       },
       "tier": "listed"
     },
@@ -7656,7 +7656,7 @@
       "addedAt": "2026-09-20",
       "metric": {
         "type": "stars",
-        "value": 410
+        "value": 411
       },
       "sentiment": null,
       "tags": [
@@ -7772,7 +7772,7 @@
       "addedAt": "2026-09-20",
       "metric": {
         "type": "stars",
-        "value": 2957
+        "value": 2956
       },
       "sentiment": null,
       "tags": [
@@ -7873,7 +7873,7 @@
       "addedAt": "2026-09-23",
       "metric": {
         "type": "stars",
-        "value": 184
+        "value": 185
       },
       "sentiment": null,
       "tags": [
@@ -7886,7 +7886,7 @@
         "archived": false,
         "license": "MIT",
         "language": "Rust",
-        "pushedAt": "2026-12-19T05:18:59Z"
+        "pushedAt": "2026-12-20T08:15:41Z"
       },
       "tier": "listed"
     },
@@ -8549,7 +8549,7 @@
         "archived": false,
         "license": "NOASSERTION",
         "language": "Python",
-        "pushedAt": "2026-12-18T09:42:48Z"
+        "pushedAt": "2026-12-20T06:30:15Z"
       },
       "tier": "listed"
     },
@@ -8600,7 +8600,7 @@
       "addedAt": "2026-09-23",
       "metric": {
         "type": "stars",
-        "value": 624
+        "value": 625
       },
       "sentiment": null,
       "tags": [
@@ -9118,7 +9118,7 @@
         "archived": false,
         "license": "NOASSERTION",
         "language": "Python",
-        "pushedAt": "2026-12-19T07:00:43Z"
+        "pushedAt": "2026-12-20T07:09:33Z"
       },
       "tier": "listed"
     },
@@ -9169,7 +9169,7 @@
       "addedAt": "2026-09-25",
       "metric": {
         "type": "stars",
-        "value": 739
+        "value": 740
       },
       "sentiment": null,
       "tags": [
@@ -9303,7 +9303,7 @@
         "archived": false,
         "license": "",
         "language": "TypeScript",
-        "pushedAt": "2026-12-19T06:15:41Z"
+        "pushedAt": "2026-12-20T06:20:43Z"
       },
       "tier": "listed"
     },
@@ -9701,7 +9701,7 @@
         "archived": false,
         "license": "Apache-2.0",
         "language": "JavaScript",
-        "pushedAt": "2026-12-19T04:28:43Z"
+        "pushedAt": "2026-12-20T02:21:53Z"
       },
       "tier": "listed"
     },
@@ -9791,7 +9791,7 @@
         "archived": false,
         "license": "NOASSERTION",
         "language": "",
-        "pushedAt": "2026-12-14T11:11:45Z"
+        "pushedAt": "2026-12-19T15:06:48Z"
       },
       "tier": "listed"
     },
@@ -10094,7 +10094,7 @@
       "addedAt": "2026-09-24",
       "metric": {
         "type": "stars",
-        "value": 12
+        "value": 13
       },
       "sentiment": null,
       "tags": [
@@ -10107,7 +10107,7 @@
         "archived": false,
         "license": "MIT",
         "language": "JavaScript",
-        "pushedAt": "2026-12-09T18:10:39Z"
+        "pushedAt": "2026-12-19T20:29:11Z"
       },
       "tier": "listed"
     },
@@ -10792,7 +10792,7 @@
         "archived": false,
         "license": "CC0-1.0",
         "language": "JavaScript",
-        "pushedAt": "2026-12-18T11:55:03Z"
+        "pushedAt": "2026-12-19T12:33:32Z"
       },
       "tier": "listed"
     },
@@ -10824,7 +10824,7 @@
         "archived": false,
         "license": "NOASSERTION",
         "language": "Python",
-        "pushedAt": "2026-12-19T06:37:45Z"
+        "pushedAt": "2026-12-20T07:54:53Z"
       },
       "tier": "listed"
     },
@@ -10856,7 +10856,7 @@
         "archived": false,
         "license": "CC0-1.0",
         "language": "HTML",
-        "pushedAt": "2026-12-19T01:02:31Z"
+        "pushedAt": "2026-12-20T01:02:25Z"
       },
       "tier": "listed"
     },
@@ -10971,7 +10971,7 @@
       "addedAt": "2026-09-30",
       "metric": {
         "type": "stars",
-        "value": 139
+        "value": 140
       },
       "sentiment": null,
       "tags": [
@@ -11144,7 +11144,7 @@
         "archived": false,
         "license": "",
         "language": "TypeScript",
-        "pushedAt": "2026-12-19T03:03:51Z"
+        "pushedAt": "2026-12-20T02:49:34Z"
       },
       "tier": "unproven"
     },
@@ -11163,7 +11163,7 @@
       "addedAt": "2026-10-01",
       "metric": {
         "type": "stars",
-        "value": 8078
+        "value": 8079
       },
       "sentiment": null,
       "tags": [
@@ -11320,7 +11320,7 @@
         "archived": false,
         "license": "NOASSERTION",
         "language": "Python",
-        "pushedAt": "2026-12-18T10:02:03Z"
+        "pushedAt": "2026-12-19T09:37:58Z"
       },
       "tier": "listed"
     },
@@ -11590,7 +11590,7 @@
         "archived": false,
         "license": "MIT",
         "language": "JavaScript",
-        "pushedAt": "2026-12-18T08:25:24Z"
+        "pushedAt": "2026-12-19T08:00:22Z"
       },
       "tier": "listed"
     },
@@ -11635,7 +11635,7 @@
       "addedAt": "2026-10-04",
       "metric": {
         "type": "stars",
-        "value": 63
+        "value": 64
       },
       "sentiment": null,
       "tags": [
@@ -11648,7 +11648,7 @@
         "archived": false,
         "license": "MIT",
         "language": "TypeScript",
-        "pushedAt": "2026-12-12T21:42:25Z"
+        "pushedAt": "2026-12-19T21:42:40Z"
       },
       "tier": "listed"
     },
@@ -12229,7 +12229,7 @@
         "archived": false,
         "license": "MIT",
         "language": "Go",
-        "pushedAt": "2026-12-15T17:13:50Z"
+        "pushedAt": "2026-12-20T06:32:19Z"
       },
       "tier": "listed"
     },
@@ -12531,7 +12531,7 @@
         "archived": false,
         "license": "NOASSERTION",
         "language": "Python",
-        "pushedAt": "2026-12-18T12:28:34Z"
+        "pushedAt": "2026-12-19T11:50:28Z"
       },
       "tier": "listed"
     },
@@ -13040,7 +13040,7 @@
         "archived": false,
         "license": "CC0-1.0",
         "language": "JavaScript",
-        "pushedAt": "2026-12-19T05:29:36Z"
+        "pushedAt": "2026-12-20T05:28:50Z"
       },
       "tier": "listed"
     },
@@ -13239,7 +13239,7 @@
       "addedAt": "2026-10-13",
       "metric": {
         "type": "stars",
-        "value": 6
+        "value": 7
       },
       "sentiment": null,
       "tags": [
@@ -13479,7 +13479,7 @@
       "addedAt": "2026-10-15",
       "metric": {
         "type": "stars",
-        "value": 89
+        "value": 91
       },
       "sentiment": null,
       "tags": [
@@ -13778,7 +13778,7 @@
       "addedAt": "2026-10-19",
       "metric": {
         "type": "stars",
-        "value": 3844
+        "value": 3853
       },
       "sentiment": null,
       "tags": [
@@ -14709,7 +14709,7 @@
       ],
       "repo": {
         "slug": "takumi-golf/jev-fill-pdf",
-        "archived": false,
+        "archived": true,
         "license": "MIT",
         "language": "HTML",
         "pushedAt": "2026-09-22T15:24:24Z"
@@ -14867,7 +14867,7 @@
       "addedAt": "2026-10-26",
       "metric": {
         "type": "stars",
-        "value": 160
+        "value": 163
       },
       "sentiment": null,
       "tags": [
